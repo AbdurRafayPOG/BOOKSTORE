@@ -80,9 +80,9 @@ git clone https://github.com/AbdurRafayPOG/BOOKSTORE-WEBSITE.git
 ```bash
 C:\xampp\htdocs\
 ```
-Step 3️⃣: Start XAMPP MySQL
+### Step 3️⃣: Start XAMPP MySQL
 
-Step 4️⃣: Create Database
+### Step 4️⃣: Create Database
 
 Go to:
 ```bash
@@ -99,9 +99,9 @@ Open your browser and visit:
 http://localhost/BOOKSTORE-WEBSITE/
 ```
 
-👨‍💻 Author
+###  👨‍💻 Author
 
-Abdur Rafay Imran
-GitHub: https://github.com/AbdurRafayPOG
+###  Abdur Rafay Imran
+###  GitHub: https://github.com/AbdurRafayPOG
 
 
