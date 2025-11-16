@@ -99,9 +99,9 @@ Open your browser and visit:
 http://localhost/BOOKSTORE-WEBSITE/
 ```
 
+---
+
 ###  👨‍💻 Author
 
 ###  Abdur Rafay Imran
 ###  GitHub: https://github.com/AbdurRafayPOG
-
-
