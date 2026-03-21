@@ -17,9 +17,10 @@ For added fun, the website includes a draggable and throwable **Bouncing Error A
 The entire site is fully **responsive**, ensuring a seamless experience on desktops, tablets, and mobile devices.
 
 ---
-<div align="center">
+
 ## 🛠 Technologies Used
 
+<div align="center">
 | Layer        | Technology                         |
 | ------------ | ---------------------------------- |
 | 🌐 Frontend  | HTML, CSS, JavaScript              |
