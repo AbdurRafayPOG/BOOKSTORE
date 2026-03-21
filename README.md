@@ -21,12 +21,14 @@ The entire site is fully **responsive**, ensuring a seamless experience on deskt
 ## 🛠 Technologies Used
 
 <div align="center">
+
 | Layer        | Technology                         |
 | ------------ | ---------------------------------- |
 | 🌐 Frontend  | HTML, CSS, JavaScript              |
 | ⚙ Backend    | PHP (Core PHP)                     |
 | 🛢 Database  | MySQL via phpMyAdmin (XAMPP)       |
 | 🎨 UI/Assets | FontAwesome, Custom CSS Animations |
+
 </div>
 ---
 
