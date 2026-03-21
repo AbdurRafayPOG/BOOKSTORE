@@ -30,7 +30,7 @@ The entire site is fully **responsive**, ensuring a seamless experience on deskt
 | 🎨 UI/Assets | FontAwesome, Custom CSS Animations |
 
 </div>
----
+
 
 ## 🌟 Core Features
 
