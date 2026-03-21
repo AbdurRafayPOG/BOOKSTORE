@@ -17,7 +17,7 @@ For added fun, the website includes a draggable and throwable **Bouncing Error A
 The entire site is fully **responsive**, ensuring a seamless experience on desktops, tablets, and mobile devices.
 
 ---
-
+<div align="center">
 ## 🛠 Technologies Used
 
 | Layer        | Technology                         |
@@ -26,7 +26,7 @@ The entire site is fully **responsive**, ensuring a seamless experience on deskt
 | ⚙ Backend    | PHP (Core PHP)                     |
 | 🛢 Database  | MySQL via phpMyAdmin (XAMPP)       |
 | 🎨 UI/Assets | FontAwesome, Custom CSS Animations |
-
+</div>
 ---
 
 ## 🌟 Core Features
